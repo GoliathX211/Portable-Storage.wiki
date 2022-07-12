@@ -1,5 +1,3 @@
-# Items:
-
 This mod adds 7 different bags so far that you can store your choice items in.  
 
 | **Item** | Slot Count | Usage | Picture |
